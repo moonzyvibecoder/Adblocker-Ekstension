@@ -1,0 +1,78 @@
+<!-- popup.html -->
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MoonzBlock</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>MoonBloco</h1>
+            <p>Adblocker panel</p>
+          </div>
+        </div>
+        <label class="switch" title="Aktif / nonaktif">
+          <input id="enabled" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <section class="stats-card">
+        <div class="stats-top">
+          <span class="label">Diblokir</span>
+          <span id="status" class="status">Aktif</span>
+        </div>
+        <div class="stats-main">
+          <span id="count">0</span>
+          <span class="unit">iklan</span>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-item"><span class="stat-label">Script</span><span id="statScript" class="stat-val">0</span></div>
+          <div class="stat-item"><span class="stat-label">Image</span><span id="statImage" class="stat-val">0</span></div>
+          <div class="stat-item"><span class="stat-label">Frame</span><span id="statFrame" class="stat-val">0</span></div>
+          <div class="stat-item"><span class="stat-label">Request</span><span id="statXhr" class="stat-val">0</span></div>
+        </div>
+        <p class="hint">Statistik sinkron dengan intervensi DOM.</p>
+      </section>
+
+      <section class="site-card">
+        <div class="site-row">
+          <span class="label">Situs aktif</span>
+          <span id="site" class="site">Halaman ini</span>
+        </div>
+        <button id="whitelistBtn" class="btn secondary" type="button">
+          Whitelist situs ini
+        </button>
+      </section>
+
+      <section class="site-card" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 14px;">
+        <div>
+          <span class="label" style="display: block; margin-bottom: 2px;">Stealth Mode</span>
+          <span class="hint" style="margin: 0; font-size: 10px; line-height: 1.2;">Strip referer & tracking</span>
+        </div>
+        <label class="switch">
+          <input id="stealth" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </section>
+
+      <section class="actions">
+        <button id="resetBtn" class="btn ghost" type="button">
+          Reset statistik
+        </button>
+      </section>
+
+      <footer class="footer">
+        <span>CleanBlock v1.1.4</span>
+        <span>Local only</span>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
